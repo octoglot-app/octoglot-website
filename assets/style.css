@@ -1,0 +1,157 @@
+/* octoglot website. Colours and type follow the app (notes/design.md in the app repo). */
+
+@font-face {
+  font-family: 'Nunito';
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/Nunito_400Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Nunito';
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/Nunito_700Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Nunito';
+  font-weight: 800;
+  font-display: swap;
+  src: url('fonts/Nunito_800ExtraBold.ttf') format('truetype');
+}
+
+:root {
+  --bg: #0a0d1e;
+  --bg-elevated: #121630;
+  --surface: rgba(30, 36, 75, 0.6);
+  --surface-border: rgba(130, 200, 255, 0.1);
+  --primary: #00f0ff;
+  --secondary-text: #c084fc;
+  --text: #ffffff;
+  --text-secondary: #94a3b8;
+  --glow: rgba(0, 240, 255, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(var(--bg), var(--bg-elevated));
+  color: var(--text-secondary);
+  font-family: 'Nunito', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+main,
+header,
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+
+.brand {
+  color: var(--text);
+  font-weight: 800;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+a {
+  color: var(--primary);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+h1,
+h2 {
+  color: var(--text);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 21px;
+  margin-top: 2em;
+}
+
+strong {
+  color: var(--text);
+}
+
+.hero {
+  text-align: center;
+  padding: 32px 0 8px;
+}
+
+.hero img {
+  width: 192px;
+  height: 192px;
+  filter: drop-shadow(0 0 32px var(--glow));
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin: 8px 0 0;
+}
+
+.tagline {
+  color: var(--text);
+  font-size: 21px;
+  margin: 4px 0 0;
+}
+
+.tile {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 24px;
+  padding: 8px 24px;
+  margin: 24px 0;
+}
+
+.tile ul {
+  padding-left: 20px;
+}
+
+.tile li {
+  margin: 12px 0;
+}
+
+.note {
+  color: var(--secondary-text);
+  text-align: center;
+}
+
+footer {
+  border-top: 1px solid var(--surface-border);
+  margin-top: 48px;
+  padding-top: 16px;
+  padding-bottom: 32px;
+  font-size: 15px;
+}
+
+footer a {
+  color: var(--text-secondary);
+  margin-right: 16px;
+}
